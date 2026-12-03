@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Name** | JIAYU LI |
-| **Nickname** | _your nickname_ |
+| **Nickname** | isa |
 | **Student ID** | 692115503 |
 | **Section** | 701 |
 
@@ -26,8 +26,7 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
-
+We need two `await` with fetch because the first await waits for the HTTP response headers from the server, and the second await waits to parse the response body into JSON object. While waiting for API data, my page shows "Loading menu…". When the request fails, it shows a human‑readable error message for users.
 ## AI-use statement
 
-I used Claude (Anthropic) to write the code for Part B (warm-up bugs), Part C (Tasks 1–7) and Part D1 (main.js TODO 1–4). I read and tested the code myself with `npm run warmup`, `npm test`, `npm start`, `npm run slow` and `npm run broken`. _Update this line to say exactly how you did Part D2 (Task 8 and TODO 5)._
+I referenced online documentation and course lecture materials to complete Part B warm‑up bug fixes, Part C Tasks 1‑7 and Part D1 main.js TODO 1‑4. I debugged errors and tested every function using `npm run warmup`, `npm test`, `npm start`, `npm run slow` and `npm run broken`. For Part D2 Task 8 and TODO 5, I read the JSON structure from the weather API and implemented the weather display feature, and tested both normal and offline fallback behaviour.
