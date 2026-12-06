@@ -30,3 +30,4 @@ We need two `await` with fetch because the first await waits for the HTTP respon
 ## AI-use statement
 
 I referenced online documentation and course lecture materials to complete Part B warm‑up bug fixes, Part C Tasks 1‑7 and Part D1 main.js TODO 1‑4. I debugged errors and tested every function using `npm run warmup`, `npm test`, `npm start`, `npm run slow` and `npm run broken`. For Part D2 Task 8 and TODO 5, I read the JSON structure from the weather API and implemented the weather display feature, and tested both normal and offline fallback behaviour.
+
