@@ -2,38 +2,39 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Jiayu Li |
+| **Nickname** | Isa |
+| **Student ID** | 692115503 |
 | **Section** | 701 |
 
 ## How to run
 
-```bash
-cd lab04
-npm install      # once, after git clone: downloads Express into node_modules
-npm run warmup   # Part B
-npm test         # Part C (and Task 8)
-npm start        # http://localhost:3000   (stop with Ctrl + C)
-```
+`cd lab04`, then run `npm install`, `npm run warmup`, `npm test`, and `npm start` (http://localhost:3000).
 
 ## My API
 
 | Request | Answer |
 |---|---|
-| `GET /api/shop` | 200, the shop |
-| _add one row for each of your routes_ | |
+| `GET /api/hello` | 200, greeting JSON message `{ "message": "Sawasdee from Kad Café" }` |
+| `GET /api/shop` | 200, the shop object (`data/shop.json`) |
+| `GET /api/menu` | 200, all 9 menu items |
+| `GET /api/menu?category=drink` | 200, menu items filtered by `category` query |
+| `GET /api/menu/:id` | 200, matching menu item object; 404 `{ "error": "No menu item with id <id>" }` when not found |
+| `POST /api/orders` | 201, created order `{ id, itemId, name, qty, total }` with server-side price calculation; 400 `{ "error": "..." }` for invalid `itemId` or `qty` |
+| `GET /api/orders` | 200, array of current in-memory orders |
+| `DELETE /api/orders/:id` | 204, empty body when order is removed; 404 `{ "error": "..." }` when order ID is not found |
+| `ANY /api/*` (unmatched) | 404 `{ "error": "No route <METHOD> <originalUrl>" }` |
 
 ## Screenshot
 
 _Order two items on your page and take a screenshot: save it as `screenshot.png` in lab04 and it shows here._
 
-![My Kad Café order page](screenshot.png)
+[screenshot.png]
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what is the difference between 400 and 404? Why are your orders gone after a restart?_
+A `400` status code means the client sent an invalid request (such as an unknown `itemId` or a `qty` that is not an integer of at least 1), whereas `404` means the requested item, order, or `/api` route does not exist. Orders disappear after restarting the server because `orders` and `nextId` are kept in memory rather than saved to a database or file.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+Used AI to help write and review Express route handlers, explain status codes and routing rules, and draft this `README.md`; I reviewed all code and can explain every line.
