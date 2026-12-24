@@ -22,7 +22,11 @@ app.get("/", (req, res) => {
 // Task 3 — GET /menu → render views/menu.ejs with { title: "Menu", items }
 //          GET /menu?category=drink → only that category (the same filter as in Lab 4)
 // TODO
-
+app.get("/menu", (req, res) => {
+  const { category } = req.query;
+  const items = category ? menu.filter((item) => item.category === category) : menu;
+  res.render("menu", { title: "Menu", items });
+});
 // Task 4 — GET /menu/F01 → render views/item.ejs with { title: item.name, item }
 //          unknown id    → status 404, render views/404.ejs with { title: "Not found" }
 // TODO
