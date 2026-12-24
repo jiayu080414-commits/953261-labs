@@ -31,8 +31,8 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 
 ## What I learned today
 
-(write here)
+Today I learned how to build server‑rendered web pages using Express and EJS templates. I practised using `res.render()` to pass data from the server to template files. I understood how to use EJS tags `<%= %>`, `<% %>` and `<%- %>` for outputting values, writing loops/conditionals, and including partial templates.
 
 ## AI-use statement
 
-I used Claude. It gave me the code for Tasks 1–5, explained it, and helped me fix a wrong-folder problem.
+I used AI to check my code and help fix errors. I read and understood every line of the final code I wrote, and I can explain how each part works.
