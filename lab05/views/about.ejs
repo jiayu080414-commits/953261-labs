@@ -1,0 +1,24 @@
+<%- include("partials/head") %>
+<%- include("partials/header") %>
+
+<h1>About Kad Café</h1>
+
+<p>
+  Welcome to <%= shop.name %>!
+</p >
+
+<p>
+  Our café is located at <%= shop.branch %>.
+</p >
+
+<h2>Opening Hours</h2>
+
+<p>
+  We are open from <%= shop.opens %> to <%= shop.closes %>.
+</p >
+
+<p class="notice"><%= shop.message %></p >
+
+<p><a href=" ">Explore our menu</a ></p >
+
+<%- include("partials/footer") %>
